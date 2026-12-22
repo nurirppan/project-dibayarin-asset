@@ -1,0 +1,13 @@
+{
+  "name": "dibayarin-aset",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catatan keuangan pribadi: target tahunan, tagihan yang dibayarin aset, dan uji aset",
+  "scripts": {
+    "test": "node --test tes/mesin.test.js",
+    "test:browser": "node tes/semua.js"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
